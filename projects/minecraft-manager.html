@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A browser console for checking server health, managing player access and backing up game worlds.">
+  <meta name="theme-color" content="#101827">
+  <title>Minecraft Manager | Michael Maynes</title>
+  <link rel="stylesheet" href="../style.css?v=20261231">
+  <script defer src="gallery.js"></script>
+</head>
+<body class="case">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header>
+    <div class="case-wrap">
+      <div class="case-links">
+        <a href="../#projects">← All projects</a>
+        <a class="byline" href="../">Michael G. Maynes Jr.</a>
+      </div>
+      <p class="eyebrow">SERVER ADMINISTRATION</p>
+      <h1>Minecraft Manager</h1>
+      <p class="intro">I manage a game server from a browser, with the console, player activity and backups in one place.</p>
+    </div>
+  </header>
+  <main id="main-content">
+    <div class="case-layout">
+      <section class="gallery" aria-label="Minecraft Manager screenshots">
+        <div class="gallery-head">
+          <h2>Screenshots</h2>
+          <div class="gallery-controls" hidden>
+            <button type="button" data-step="-1" aria-label="Previous screenshot">←</button>
+            <span class="count">1 / 6</span>
+            <button type="button" data-step="1" aria-label="Next screenshot">→</button>
+          </div>
+        </div>
+        <div class="screens" aria-live="polite" aria-atomic="true">
+          <figure id="screen-1">
+            <a class="screen" href="minecraft-console.jpg" target="_blank" rel="noopener" aria-label="Open Server console at full size in a new tab">
+              <img src="minecraft-console.jpg" width="2600" height="2148" alt="Server console" fetchpriority="high" decoding="async">
+              <span aria-hidden="true">Full size ↗</span>
+            </a>
+            <figcaption><strong>Server console</strong>The console shows the running world, connected players, latency and memory use.</figcaption>
+          </figure>
+          <figure id="screen-2">
+            <a class="screen" href="minecraft-access.jpg" target="_blank" rel="noopener" aria-label="Open Player access at full size in a new tab">
+              <img src="minecraft-access.jpg" width="2328" height="1596" alt="Player access" loading="lazy" decoding="async">
+              <span aria-hidden="true">Full size ↗</span>
+            </a>
+            <figcaption><strong>Player access</strong>Operators can compare active players with the ban list and allowlist.</figcaption>
+          </figure>
+          <figure id="screen-3">
+            <a class="screen" href="minecraft-modpacks.jpg" target="_blank" rel="noopener" aria-label="Open Modpack library at full size in a new tab">
+              <img src="minecraft-modpacks.jpg" width="2400" height="1036" alt="Modpack library" loading="lazy" decoding="async">
+              <span aria-hidden="true">Full size ↗</span>
+            </a>
+            <figcaption><strong>Modpack library</strong>Each installed pack shows its storage use and whether it is running.</figcaption>
+          </figure>
+          <figure id="screen-4">
+            <a class="screen" href="minecraft-mods.jpg" target="_blank" rel="noopener" aria-label="Open Installed mods at full size in a new tab">
+              <img src="minecraft-mods.jpg" width="2320" height="1706" alt="Installed mods" loading="lazy" decoding="async">
+              <span aria-hidden="true">Full size ↗</span>
+            </a>
+            <figcaption><strong>Installed mods</strong>The manager separates mods added by the operator from those included in the pack.</figcaption>
+          </figure>
+          <figure id="screen-5">
+            <a class="screen" href="minecraft-backups.jpg" target="_blank" rel="noopener" aria-label="Open World backups at full size in a new tab">
+              <img src="minecraft-backups.jpg" width="2440" height="1870" alt="World backups" loading="lazy" decoding="async">
+              <span aria-hidden="true">Full size ↗</span>
+            </a>
+            <figcaption><strong>World backups</strong>Operators can filter restore points by world, backup type or date and mark copies to keep.</figcaption>
+          </figure>
+          <figure id="screen-6">
+            <a class="screen" href="minecraft-logs.jpg" target="_blank" rel="noopener" aria-label="Open Server and player logs at full size in a new tab">
+              <img src="minecraft-logs.jpg" width="2340" height="1194" alt="Server and player logs" loading="lazy" decoding="async">
+              <span aria-hidden="true">Full size ↗</span>
+            </a>
+            <figcaption><strong>Server and player logs</strong>Connection events appear beside server output to help explain changes in player count.</figcaption>
+          </figure>
+        </div>
+        <p class="demo-note">This offline console uses fictional players, worlds, backups and log entries.</p>
+      </section>
+      <section class="case-details" aria-label="Project details">
+        <h2>My role</h2>
+        <p>I maintain the home lab that runs the manager and the separate Minecraft server. I keep remote access to Linux working and troubleshoot connectivity between systems.</p>
+        <h2>How it works</h2>
+        <p>Operators can compare memory use, latency and player activity with server events. Before switching modpacks or changing a world, they can check storage, take a backup and choose which copies to keep.</p>
+        <h2>Tools</h2>
+        <p class="tool-list">Linux · Python · SQLite · OpenSSH · systemd · JavaScript</p>
+      </section>
+    </div>
+    <p class="project-note">I used AI tools to help implement, test and troubleshoot this project.</p>
+  </main>
+  <footer>
+    <a href="../#projects">← All projects</a>
+    <a href="proxmox-home-lab.html">Next project · Proxmox Home Lab →</a>
+  </footer>
+</body>
+</html>

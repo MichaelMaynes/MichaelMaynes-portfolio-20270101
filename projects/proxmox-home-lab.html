@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Two virtual machines keep private apps and a game server running independently of my laptop.">
+  <meta name="theme-color" content="#101827">
+  <title>Proxmox Home Lab | Michael Maynes</title>
+  <link rel="stylesheet" href="../style.css?v=20261231">
+  <script defer src="gallery.js"></script>
+</head>
+<body class="case">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header>
+    <div class="case-wrap">
+      <div class="case-links">
+        <a href="../#projects">← All projects</a>
+        <a class="byline" href="../">Michael G. Maynes Jr.</a>
+      </div>
+      <p class="eyebrow">INFRASTRUCTURE</p>
+      <h1>Proxmox Home Lab</h1>
+      <p class="intro">My home lab runs applications, scheduled jobs and a game server even when my Mac is offline.</p>
+    </div>
+  </header>
+  <main id="main-content">
+    <div class="case-layout">
+      <section class="gallery" aria-label="Proxmox Home Lab architecture diagram">
+        <div class="gallery-head">
+          <h2>Architecture diagram</h2>
+        </div>
+        <div class="screens" aria-live="polite" aria-atomic="true">
+          <figure id="screen-1">
+            <a class="screen" href="proxmox-diagram.png" target="_blank" rel="noopener" aria-label="Open Home lab architecture at full size in a new tab">
+              <img src="proxmox-diagram.png" width="1920" height="1152" alt="Home lab architecture" fetchpriority="high" decoding="async">
+              <span aria-hidden="true">Full size ↗</span>
+            </a>
+            <figcaption><strong>Home lab architecture</strong>A Mac connects over SSH to a Proxmox host with separate virtual machines for Debian applications and Minecraft.</figcaption>
+          </figure>
+        </div>
+        <p class="demo-note">The diagram omits private hostnames and network addresses.</p>
+      </section>
+      <section class="case-details" aria-label="Project details">
+        <h2>My role</h2>
+        <p>I chose the hosting setup, configured an Ethernet address reservation and checked console connectivity after a restart. I also set a schedule for SSH access to expire.</p>
+        <h2>How it works</h2>
+        <p>Proxmox runs a Debian virtual machine for applications and a separate guest for Minecraft. Linux services and timers handle background work. I use SSH tunnels to reach private dashboards from my Mac. A separate tunnel serves the public travel site.</p>
+        <h2>Secure Mobile Access</h2>
+        <p>I set up authenticated remote access through Cloudflare Tunnel and tested biometric sign-in on mobile devices.</p>
+        <h2>Tools</h2>
+        <p class="tool-list">Proxmox VE · Debian · OpenSSH · systemd · DHCP · DNS · Cloudflare Tunnel</p>
+      </section>
+    </div>
+    <p class="project-note">I used AI tools to help implement, test and troubleshoot this project.</p>
+  </main>
+  <footer>
+    <a href="../#projects">← All projects</a>
+    <a href="application-form-assistant.html">Next project · Application Form Assistant →</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An Applydesk extension fills familiar fields, keeps existing answers and flags questions for review.">
+  <meta name="theme-color" content="#101827">
+  <title>Application Form Assistant | Michael Maynes</title>
+  <link rel="stylesheet" href="../style.css?v=20261231">
+  <script defer src="gallery.js"></script>
+</head>
+<body class="case">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header>
+    <div class="case-wrap">
+      <div class="case-links">
+        <a href="../#projects">← All projects</a>
+        <a class="byline" href="../">Michael G. Maynes Jr.</a>
+      </div>
+      <p class="eyebrow">CHROME EXTENSION</p>
+      <h1>Application Form Assistant</h1>
+      <p class="intro">The assistant uses approved profile details to fill job applications while keeping the applicant in control of the final answers.</p>
+    </div>
+  </header>
+  <main id="main-content">
+    <div class="case-layout">
+      <section class="gallery" aria-label="Application Form Assistant screenshot">
+        <div class="gallery-head">
+          <h2>Screenshot</h2>
+        </div>
+        <div class="screens" aria-live="polite" aria-atomic="true">
+          <figure id="screen-1">
+            <a class="screen" href="assistant-form.jpg" target="_blank" rel="noopener" aria-label="Open Practice form at full size in a new tab">
+              <img src="assistant-form.jpg" width="750" height="1250" alt="Practice form" fetchpriority="high" decoding="async">
+              <span aria-hidden="true">Full size ↗</span>
+            </a>
+            <figcaption><strong>Practice form</strong>A prefilled city lets me check that the assistant keeps an answer the applicant already entered.</figcaption>
+          </figure>
+        </div>
+        <p class="demo-note">This built-in practice form uses fictional details and has no submit button.</p>
+      </section>
+      <section class="case-details" aria-label="Project details">
+        <h2>My role</h2>
+        <p>I reproduced a bug where answers appeared briefly and then disappeared. I supplied examples from real forms, clarified when to use a mobile number and requested separate coverage scores for required fields and the whole form.</p>
+        <h2>How it works</h2>
+        <p>The extension reads labels, headings and nearby choices to tell similar questions apart. It matches partial work and education records, preserves existing answers and checks that new answers survive a page update. Applicants can correct matches before submitting.</p>
+        <h2>Tools</h2>
+        <p class="tool-list">JavaScript · Chrome Manifest V3 · DOM · HTML · Playwright</p>
+      </section>
+    </div>
+    <p class="project-note">I used AI tools to help implement, test and troubleshoot this project.</p>
+  </main>
+  <footer>
+    <a href="../#projects">← All projects</a>
+    <a href="training-lab.html">Next project · Real-World Training Lab 2.0 →</a>
+  </footer>
+</body>
+</html>
